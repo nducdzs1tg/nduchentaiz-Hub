@@ -1,0 +1,4 @@
+getgenv().ScriptTitle = "nduchentaiz Hub"
+getgenv().ScriptSubTitle = "Mấy thằng Tày này bt cgi?"
+getgenv().ScriptImage = "1768976723"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TranGiaHao-source/HaoModHub/refs/heads/main/HUB_VIP_BY_HAO"))()
